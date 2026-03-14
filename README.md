@@ -1,0 +1,1 @@
+# VEGA-Variational-Evidence-of-Geometric-Artifact-Formation
